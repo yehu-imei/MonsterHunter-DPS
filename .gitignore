@@ -1,0 +1,18 @@
+# Compiled binaries in root deployment directory
+/HunterPie.DPS.exe
+/HunterPie.DPS.deps.json
+/HunterPie.DPS.runtimeconfig.json
+/*.dll
+/*.pdb
+/dps-config.json
+
+# Keep native IPC library required for MHW and MHRise
+!libs/HunterPie.Native.dll
+
+# .NET build artifacts
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+*.log

@@ -1,0 +1,13 @@
+MonsterHunter-DPS
+Copyright 2026 yehu-imei
+
+This product includes software derived from HunterPie
+(https://github.com/HunterPie/HunterPie), licensed under the Apache License, Version 2.0.
+
+Summary of modifications:
+- Extracted the party damage / DPS meter overlay and required core/integration/platform
+  memory-reading modules into a standalone WPF application (`HunterPie.DPS`).
+- Removed unrelated launcher UI, monster/abnormality/chat widgets, LiveCharts plots,
+  DiscordRPC, and telemetry components.
+- Replaced heavy render-loop overlay tracking with lightweight click-through window
+  management, compact configurable width presets (default 236 px), and a system tray menu.
